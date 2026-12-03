@@ -1,0 +1,14 @@
+{
+  "description": "Audit how ready a codebase is for AI coding agents, then close the findings step by step, with the agentic-readiness-audit and agentic-readiness-implement skills.",
+  "name": "nistapp",
+  "owner": {
+    "name": "Nistapp"
+  },
+  "plugins": [
+    {
+      "description": "Audit how ready a codebase is for AI coding agents, then close the findings step by step, with the agentic-readiness-audit and agentic-readiness-implement skills.",
+      "name": "agentic-readiness",
+      "source": "./"
+    }
+  ]
+}
