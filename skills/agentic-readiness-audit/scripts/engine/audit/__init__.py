@@ -19,12 +19,12 @@ Design of record lives in ``docs/``; start at ``docs/architecture/README.md``.
 
 from __future__ import annotations
 
-__version__ = "0.5.0"  # x-release-please-version
+__version__ = "0.5.1"  # x-release-please-version
 
 #: Bumped whenever a rule pack, a check, or the instruction-variant table changes.
 #: Recorded in every report's provenance block so a report can be attributed to an
 #: exact catalogue revision (docs: Scan Engine & Tiering, § 7 Determinism).
-__ruleset_revision__ = "2026-12-02.1"
+__ruleset_revision__ = "2026-12-04.6"
 
 #: Highest framework phase this build evaluates. Phase 1 only in v1.
 __phase_ceiling__ = 1
