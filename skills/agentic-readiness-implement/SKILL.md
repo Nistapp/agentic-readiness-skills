@@ -2,7 +2,7 @@
 name: agentic-readiness-implement
 description: Close the confirmed findings of a final agentic-readiness audit report in the audited repository, one theme at a time, on a branch per theme that becomes a pull request into the repository's integration branch. Keeps its state beside the audit report, outside the repository, so a run can stop after any theme and resume later, respects every finding the owner skipped, and records existing debt instead of mass-fixing it. Use this when asked to implement, apply or fix the findings of an agentic-readiness audit report.
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
 ---
 
 # Implement

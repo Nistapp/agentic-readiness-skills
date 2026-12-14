@@ -2,7 +2,7 @@
 name: agentic-readiness-audit
 description: Audit a repository for agentic readiness against the framework's Phase-1 requirements. Runs the deterministic engine, verifies every blocker independently, resolves what the engine could not judge, and produces a schema-valid, evidence-cited report the user confirms before it is final. Use this when asked to audit, assess or score a repository's readiness for AI coding agents, or to run the agentic-readiness-audit.
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
 ---
 
 # Audit

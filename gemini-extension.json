@@ -1,5 +1,5 @@
 {
   "description": "Audit how ready a codebase is for AI coding agents, then close the findings step by step, with the agentic-readiness-audit and agentic-readiness-implement skills.",
   "name": "agentic-readiness",
-  "version": "0.5.1"
+  "version": "0.5.2"
 }
